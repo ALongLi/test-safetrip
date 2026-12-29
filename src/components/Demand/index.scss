@@ -1,0 +1,49 @@
+
+.progItem_default{
+    display: flex;
+    align-items:center;
+    .yuan{
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background-color: #e8e5e5;
+        color: #9e9d9d;
+        text-align: center;
+        line-height: 32px;
+    }
+    .title{
+        font-size: 16px;
+        margin-left: 8px;
+    }
+    .transline{
+        width:20vw;
+        height:1px;
+        background-color:#e8e5e5;
+        margin-left: 5px;
+    }
+}
+.progItem{
+    display: flex;
+    align-items:center;
+    .yuan{
+        //w32 h32 br50b bgc1677FF cFFFFFF tac lh32
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background-color: #1677FF;
+        color: #FFFFFF;
+        text-align: center;
+        line-height: 32px;
+    }
+    .title{
+        font-size: 16px;
+        font-weight: bold;
+        margin-left: 8px;
+    }
+    .transline{
+        width:20vw;
+        height:1px;
+        background-color:#1677FF;
+        margin-left: 5px;
+    }
+}

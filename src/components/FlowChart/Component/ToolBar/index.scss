@@ -1,0 +1,72 @@
+.flowChart_toolBar {
+  width: 160px;
+  position: absolute;
+  margin-bottom: 10px;
+  background-color: #fff;
+  border: 1px solid #8c8c8c;
+  border-radius: 3px;
+  z-index: 101;
+  &_toolItem {
+    position: relative;
+    width: 26px;
+    height: 24px !important;
+    padding: 0 !important;
+    &:hover {
+      background: #f8f8f8;
+      .flowChart_toolBar_toolItem-tips {
+        opacity: 1;
+        transform: scale(1) translateX(-30%);
+      }
+    }
+    &:active,
+    &:focus {
+      .flowChart_toolBar_toolItem-tips {
+        position: absolute;
+      }
+    }
+    &-ico {
+      width: 26px;
+      height: 24px;
+      span{
+        height: 100%;
+      }
+    }
+    &-tips {
+      position: absolute;
+      left: 0px;
+      top: 30px;
+      // width: 32px;
+      padding: 6px;
+      font-size: 12px;
+      letter-spacing: 0;
+      line-height: 17px;
+      border-radius: 4px;
+      transform: scale(0.7) translateY(-50%);
+      opacity: 0;
+      transition: transform ease 300ms;
+      //white-space: pre-wrap;
+      color: #fff;
+      background-color: rgba(0, 0, 0, 0.7);
+      z-index: 300;
+      &::before {
+        content: '';
+        position: absolute;
+        left: 45%;
+        top: -2px;
+        transform: rotate(0deg) translateY(-50%);
+        border-width: 0 3px 3px;
+        border-style: solid;
+        border-color: transparent transparent rgba(0, 0, 0, 0.7);
+      }
+    }
+  }
+}
+
+.flowChart_toolBar.true {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+}
+.flowChart_toolBar .anticon {
+  vertical-align: 0.125em;
+}

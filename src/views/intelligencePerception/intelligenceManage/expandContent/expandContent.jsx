@@ -1,0 +1,41 @@
+import React, { useEffect, useState } from 'react'
+import './expandContent.scss'
+
+const ExpandContent = ({ content }) => {
+  const isContentTooLong = content.length > 200
+  const [isExpanded, setIsExpanded] = useState(false)
+  const [displayContent, setDisplayContent] = useState(content)
+
+  useEffect(() => {
+    if (isContentTooLong && !isExpanded) {
+      setDisplayContent(`${content.substring(0, 200)}...`)
+    }
+    if (isContentTooLong && isExpanded) {
+      setDisplayContent(`${content} [收起]`)
+    }
+  }, [])
+
+  // 展开
+  const expandContent = () => {
+    setDisplayContent(content)
+    setIsExpanded(true)
+  }
+
+  // 收起
+  const retractContent = () => {
+    setIsExpanded(false)
+    setDisplayContent(`${content.substring(0, 200)}...`)
+  }
+
+  return (
+    <div style={{ marginRight: '8px' }}>
+      <div className='content-container'>
+        {displayContent}
+        {(isContentTooLong && !isExpanded) && <a key='expand' onClick={expandContent}>展开</a>}
+        {(isContentTooLong && isExpanded) && <a key='collapse' onClick={retractContent}>收起</a>}
+      </div>
+    </div>
+  )
+}
+
+export default ExpandContent

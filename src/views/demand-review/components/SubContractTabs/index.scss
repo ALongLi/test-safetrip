@@ -1,0 +1,43 @@
+// 子契约三 tab 容器的结构性样式。布局间距优先用原子类，这里只放
+// 卡片容器、tab 条间距与 Agent 生成标识的高亮三项
+.sub-contract-tabs {
+  padding: 4px 16px 12px;
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+
+  // 第一个 tab 内的 SubContractCheckTable 自带 .inner-card，
+  // 嵌在本卡片里会出现双层边框，去掉内层那圈。
+  // 选择器多带一层是为了压过 ReviewPanel/index.scss 的 `.review-panel .inner-card`（同权重）
+  .ant-tabs-tabpane .inner-card {
+    padding: 0;
+    border: none;
+  }
+
+  // 同理：Antd 的 `.ant-tabs >.ant-tabs-nav` 与两段式选择器同权重，这里多带一层确保生效
+  .ant-tabs > .ant-tabs-nav {
+    margin-bottom: 12px;
+  }
+
+  .sub-tab-label {
+    display: inline-block;
+  }
+
+  // R4.2：Agent 已生成该模块配置时高亮 tab 标题。
+  // 取紫色而不是主题蓝——蓝色是 Antd 选中态 tab 的颜色，两者叠在一起分不出
+  .sub-tab-label.agent-generated {
+    font-weight: 500;
+    color: #722ed1;
+  }
+
+  .sub-tab-label.agent-generated::before {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-right: 6px;
+    vertical-align: middle;
+    content: '';
+    background: #722ed1;
+    border-radius: 50%;
+  }
+}

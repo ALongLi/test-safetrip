@@ -1,0 +1,63 @@
+// 视觉与「接入开发指引」（DevGuidePanel）保持一致：容器不加底色边框，
+// 序号为浅蓝底圆形徽标，副文案用次级灰。class 名保留 output-case-* 前缀，
+// 避免跨组件依赖 DevGuidePanel/index.scss 的加载时机
+.output-case-guide {
+  .output-case-step {
+    display: flex;
+    margin-bottom: 20px;
+  }
+
+  .output-case-step:last-child {
+    margin-bottom: 0;
+  }
+
+  .output-case-step-index {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #e6f4ff;
+    color: #1677ff;
+    font-size: 13px;
+    line-height: 24px;
+    text-align: center;
+    flex-shrink: 0;
+    margin-right: 12px;
+  }
+
+  .output-case-step-body {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .output-case-step-title {
+    font-weight: 500;
+    color: #1d2129;
+    margin-bottom: 4px;
+  }
+
+  .output-case-step-sub {
+    font-size: 13px;
+    color: #86909c;
+    // 本面板的副文案含完整配置地址，长 URL 需强制折行，否则会撑破卡片
+    word-break: break-all;
+  }
+
+  .output-case-step-sub a {
+    color: #1677ff;
+  }
+
+  .output-case-doc {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .output-case-note {
+    margin-left: 8px;
+    color: #86909c;
+  }
+
+  .ml4 {
+    margin-left: 4px;
+  }
+}

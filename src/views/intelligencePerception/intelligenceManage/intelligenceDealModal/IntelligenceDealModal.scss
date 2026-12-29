@@ -1,0 +1,56 @@
+.outer-container {
+  display: flex;
+  flex-wrap: wrap;
+  .tool-container {
+    margin-top: 12px;
+    margin-left: 12px;
+    display: flex;
+    padding: 8px 10px;
+    align-items: center;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    box-shadow: 0px 4px 10px 0px rgba(223, 223, 223, 0.2);
+
+    .left-icon {
+      width: 65px;
+      height: 65px;
+      line-height: 65px;
+      border-radius: 50%;
+      font-weight: bold;
+      text-align: center;
+      border: 2px dashed #d9d9d9;
+      font-size: 16px;
+      // border-image: linear-gradient(to right, #acafe5, #578aef) 1;
+    }
+
+    .right-content {
+      // background-color: aqua;
+      width: 210px;
+      margin-left: 15px;
+
+      .right-title {
+        font-size: 14px;
+        font-weight: bold;
+      }
+
+      .right-desc {
+        margin-top: 4px;
+        height: 70px;
+        // background-color: aliceblue;
+        color: #838383;
+      }
+    }
+  }
+
+  .tool-container:hover{
+    cursor: pointer;
+    background-color: rgba(232, 227, 227, 0.3);
+    box-shadow: 0px 0px 5px 0px rgba(0, 0, 0, 0.142);
+    .left-icon{
+      font-size: 18px;
+    }
+    .right-title {
+      font-size: 16px;
+    }
+  }
+}

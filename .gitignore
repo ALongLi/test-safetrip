@@ -1,0 +1,26 @@
+node_modules
+build
+dist
+.next
+release
+.idea
+_nfes_types/
+.DS_Store
+.idea
+.vscode
+node_modules
+.next
+next.config.js
+release
+.history
+eslint-report.json
+build
+_nfes_types
+coverage
+demo
+__pycache__
+doc/
+
+# swagger-mcp-toolkit 在工作目录下生成的缓存与日志
+swagger-cache/
+logs/

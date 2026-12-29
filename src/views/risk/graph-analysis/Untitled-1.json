@@ -1,0 +1,1704 @@
+{
+    "nodes": [
+        {
+            "nodeId": "src_001",
+            "nodeEncode": "6453820489135108633",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:00.000",
+            "updateTime": "2026-01-01 08:00:00.000",
+            "nodeEncodeId": 1,
+            "nodeTypeIndex": 0
+        },
+        {
+            "nodeId": "target_088",
+            "nodeEncode": "-7078277925507158879",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:28.000",
+            "updateTime": "2026-01-01 08:01:28.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 1
+        },
+        {
+            "nodeId": "target_078",
+            "nodeEncode": "-1533644870176128431",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:18.000",
+            "updateTime": "2026-01-01 08:01:18.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 2
+        },
+        {
+            "nodeId": "target_035",
+            "nodeEncode": "3008251887079352539",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:35.000",
+            "updateTime": "2026-01-01 08:00:35.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 3
+        },
+        {
+            "nodeId": "target_015",
+            "nodeEncode": "5865598732179520563",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:15.000",
+            "updateTime": "2026-01-01 08:00:15.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 4
+        },
+        {
+            "nodeId": "target_080",
+            "nodeEncode": "-3689383156138497976",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:20.000",
+            "updateTime": "2026-01-01 08:01:20.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 5
+        },
+        {
+            "nodeId": "target_081",
+            "nodeEncode": "4349640195057353194",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:21.000",
+            "updateTime": "2026-01-01 08:01:21.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 6
+        },
+        {
+            "nodeId": "target_084",
+            "nodeEncode": "-79341732293643875",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:24.000",
+            "updateTime": "2026-01-01 08:01:24.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 7
+        },
+        {
+            "nodeId": "target_086",
+            "nodeEncode": "6691538843066938209",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:26.000",
+            "updateTime": "2026-01-01 08:01:26.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 8
+        },
+        {
+            "nodeId": "target_036",
+            "nodeEncode": "9055325715869210074",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:36.000",
+            "updateTime": "2026-01-01 08:00:36.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 9
+        },
+        {
+            "nodeId": "target_098",
+            "nodeEncode": "-9211274598613701312",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:38.000",
+            "updateTime": "2026-01-01 08:01:38.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 10
+        },
+        {
+            "nodeId": "target_041",
+            "nodeEncode": "1006465245340393917",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:41.000",
+            "updateTime": "2026-01-01 08:00:41.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 11
+        },
+        {
+            "nodeId": "target_061",
+            "nodeEncode": "3936898683083407061",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:01.000",
+            "updateTime": "2026-01-01 08:01:01.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 12
+        },
+        {
+            "nodeId": "target_072",
+            "nodeEncode": "-5797820575950414587",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:12.000",
+            "updateTime": "2026-01-01 08:01:12.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 13
+        },
+        {
+            "nodeId": "target_056",
+            "nodeEncode": "2185676456621946576",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:56.000",
+            "updateTime": "2026-01-01 08:00:56.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 14
+        },
+        {
+            "nodeId": "target_006",
+            "nodeEncode": "1144809458789647390",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:06.000",
+            "updateTime": "2026-01-01 08:00:06.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 15
+        },
+        {
+            "nodeId": "target_093",
+            "nodeEncode": "-61525802616121006",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:33.000",
+            "updateTime": "2026-01-01 08:01:33.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 16
+        },
+        {
+            "nodeId": "target_018",
+            "nodeEncode": "-7074767679360955788",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:18.000",
+            "updateTime": "2026-01-01 08:00:18.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 17
+        },
+        {
+            "nodeId": "target_043",
+            "nodeEncode": "4127460795324927113",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:43.000",
+            "updateTime": "2026-01-01 08:00:43.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 18
+        },
+        {
+            "nodeId": "target_017",
+            "nodeEncode": "-33862708500333159",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:17.000",
+            "updateTime": "2026-01-01 08:00:17.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 19
+        },
+        {
+            "nodeId": "target_059",
+            "nodeEncode": "-163775836256864266",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:59.000",
+            "updateTime": "2026-01-01 08:00:59.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 20
+        },
+        {
+            "nodeId": "target_099",
+            "nodeEncode": "-2260439382105244483",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:39.000",
+            "updateTime": "2026-01-01 08:01:39.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 21
+        },
+        {
+            "nodeId": "target_047",
+            "nodeEncode": "5854982268362201057",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:47.000",
+            "updateTime": "2026-01-01 08:00:47.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 22
+        },
+        {
+            "nodeId": "target_008",
+            "nodeEncode": "-6567536011739107389",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:08.000",
+            "updateTime": "2026-01-01 08:00:08.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 23
+        },
+        {
+            "nodeId": "target_028",
+            "nodeEncode": "6656228064692639857",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:28.000",
+            "updateTime": "2026-01-01 08:00:28.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 24
+        },
+        {
+            "nodeId": "target_082",
+            "nodeEncode": "2186890493996800816",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:22.000",
+            "updateTime": "2026-01-01 08:01:22.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 25
+        },
+        {
+            "nodeId": "target_065",
+            "nodeEncode": "-968362772566535834",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:05.000",
+            "updateTime": "2026-01-01 08:01:05.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 26
+        },
+        {
+            "nodeId": "target_073",
+            "nodeEncode": "8747181650480057222",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:13.000",
+            "updateTime": "2026-01-01 08:01:13.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 27
+        },
+        {
+            "nodeId": "target_023",
+            "nodeEncode": "-1973532281873285574",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:23.000",
+            "updateTime": "2026-01-01 08:00:23.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 28
+        },
+        {
+            "nodeId": "target_087",
+            "nodeEncode": "-1887527659850900853",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:27.000",
+            "updateTime": "2026-01-01 08:01:27.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 29
+        },
+        {
+            "nodeId": "target_037",
+            "nodeEncode": "722623713704155560",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:37.000",
+            "updateTime": "2026-01-01 08:00:37.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 30
+        },
+        {
+            "nodeId": "target_027",
+            "nodeEncode": "-125350629018831408",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:27.000",
+            "updateTime": "2026-01-01 08:00:27.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 31
+        },
+        {
+            "nodeId": "target_050",
+            "nodeEncode": "-6715555391716062467",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:50.000",
+            "updateTime": "2026-01-01 08:00:50.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 32
+        },
+        {
+            "nodeId": "target_049",
+            "nodeEncode": "2432614107867877672",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:49.000",
+            "updateTime": "2026-01-01 08:00:49.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 33
+        },
+        {
+            "nodeId": "target_058",
+            "nodeEncode": "6981380372710644077",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:58.000",
+            "updateTime": "2026-01-01 08:00:58.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 34
+        },
+        {
+            "nodeId": "target_055",
+            "nodeEncode": "4566571640735356637",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:55.000",
+            "updateTime": "2026-01-01 08:00:55.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 35
+        },
+        {
+            "nodeId": "target_004",
+            "nodeEncode": "434178334504176403",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:04.000",
+            "updateTime": "2026-01-01 08:00:04.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 36
+        },
+        {
+            "nodeId": "target_071",
+            "nodeEncode": "-2799735956551931217",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:11.000",
+            "updateTime": "2026-01-01 08:01:11.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 37
+        },
+        {
+            "nodeId": "target_020",
+            "nodeEncode": "6831823939734259796",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:20.000",
+            "updateTime": "2026-01-01 08:00:20.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 38
+        },
+        {
+            "nodeId": "target_096",
+            "nodeEncode": "-8364479867352743805",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:36.000",
+            "updateTime": "2026-01-01 08:01:36.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 39
+        },
+        {
+            "nodeId": "target_022",
+            "nodeEncode": "-7155110291641302287",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:22.000",
+            "updateTime": "2026-01-01 08:00:22.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 40
+        },
+        {
+            "nodeId": "target_095",
+            "nodeEncode": "-14954741610630350",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:35.000",
+            "updateTime": "2026-01-01 08:01:35.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 41
+        },
+        {
+            "nodeId": "target_068",
+            "nodeEncode": "-4223439433907623368",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:08.000",
+            "updateTime": "2026-01-01 08:01:08.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 42
+        },
+        {
+            "nodeId": "target_040",
+            "nodeEncode": "-1678856712143304614",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:40.000",
+            "updateTime": "2026-01-01 08:00:40.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 43
+        },
+        {
+            "nodeId": "target_030",
+            "nodeEncode": "-4676916003100213534",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:30.000",
+            "updateTime": "2026-01-01 08:00:30.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 44
+        },
+        {
+            "nodeId": "target_002",
+            "nodeEncode": "2063711678619251364",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:02.000",
+            "updateTime": "2026-01-01 08:00:02.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 45
+        },
+        {
+            "nodeId": "target_074",
+            "nodeEncode": "-5817306536890724458",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:14.000",
+            "updateTime": "2026-01-01 08:01:14.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 46
+        },
+        {
+            "nodeId": "target_094",
+            "nodeEncode": "1148946808388143736",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:34.000",
+            "updateTime": "2026-01-01 08:01:34.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 47
+        },
+        {
+            "nodeId": "target_046",
+            "nodeEncode": "1015890182922433774",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:46.000",
+            "updateTime": "2026-01-01 08:00:46.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 48
+        },
+        {
+            "nodeId": "target_024",
+            "nodeEncode": "-3697664051943241034",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:24.000",
+            "updateTime": "2026-01-01 08:00:24.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 49
+        },
+        {
+            "nodeId": "target_075",
+            "nodeEncode": "-2474155198762142730",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:15.000",
+            "updateTime": "2026-01-01 08:01:15.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 50
+        },
+        {
+            "nodeId": "target_077",
+            "nodeEncode": "7126379129765000481",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:17.000",
+            "updateTime": "2026-01-01 08:01:17.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 51
+        },
+        {
+            "nodeId": "target_070",
+            "nodeEncode": "6520694632836683833",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:10.000",
+            "updateTime": "2026-01-01 08:01:10.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 52
+        },
+        {
+            "nodeId": "target_025",
+            "nodeEncode": "9147143431849262791",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:25.000",
+            "updateTime": "2026-01-01 08:00:25.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 53
+        },
+        {
+            "nodeId": "target_029",
+            "nodeEncode": "8707239633302064246",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:29.000",
+            "updateTime": "2026-01-01 08:00:29.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 54
+        },
+        {
+            "nodeId": "target_045",
+            "nodeEncode": "-7493258396138595425",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:45.000",
+            "updateTime": "2026-01-01 08:00:45.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 55
+        },
+        {
+            "nodeId": "target_066",
+            "nodeEncode": "1333352588077593593",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:06.000",
+            "updateTime": "2026-01-01 08:01:06.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 56
+        },
+        {
+            "nodeId": "target_097",
+            "nodeEncode": "-3351495628198757227",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:37.000",
+            "updateTime": "2026-01-01 08:01:37.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 57
+        },
+        {
+            "nodeId": "target_001",
+            "nodeEncode": "7296552535048447226",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:01.000",
+            "updateTime": "2026-01-01 08:00:01.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 58
+        },
+        {
+            "nodeId": "target_009",
+            "nodeEncode": "-2984628686701480154",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:09.000",
+            "updateTime": "2026-01-01 08:00:09.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 59
+        },
+        {
+            "nodeId": "target_010",
+            "nodeEncode": "9040346632069529038",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:10.000",
+            "updateTime": "2026-01-01 08:00:10.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 60
+        },
+        {
+            "nodeId": "target_038",
+            "nodeEncode": "-4728448237257568007",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:38.000",
+            "updateTime": "2026-01-01 08:00:38.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 61
+        },
+        {
+            "nodeId": "target_091",
+            "nodeEncode": "7270043173215878343",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:31.000",
+            "updateTime": "2026-01-01 08:01:31.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 62
+        },
+        {
+            "nodeId": "target_042",
+            "nodeEncode": "-1784929808056058081",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:42.000",
+            "updateTime": "2026-01-01 08:00:42.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 63
+        },
+        {
+            "nodeId": "target_064",
+            "nodeEncode": "-108236709108115741",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:04.000",
+            "updateTime": "2026-01-01 08:01:04.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 64
+        },
+        {
+            "nodeId": "target_048",
+            "nodeEncode": "7060785818828278828",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:48.000",
+            "updateTime": "2026-01-01 08:00:48.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 65
+        },
+        {
+            "nodeId": "target_014",
+            "nodeEncode": "-7503063557498254645",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:14.000",
+            "updateTime": "2026-01-01 08:00:14.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 66
+        },
+        {
+            "nodeId": "target_060",
+            "nodeEncode": "4283382827827853396",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:00.000",
+            "updateTime": "2026-01-01 08:01:00.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 67
+        },
+        {
+            "nodeId": "target_076",
+            "nodeEncode": "-7111448008561415747",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:16.000",
+            "updateTime": "2026-01-01 08:01:16.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 68
+        },
+        {
+            "nodeId": "target_034",
+            "nodeEncode": "4812556354105345108",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:34.000",
+            "updateTime": "2026-01-01 08:00:34.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 69
+        },
+        {
+            "nodeId": "target_032",
+            "nodeEncode": "-1160131955636012507",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:32.000",
+            "updateTime": "2026-01-01 08:00:32.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 70
+        },
+        {
+            "nodeId": "target_062",
+            "nodeEncode": "3803513913941369947",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:02.000",
+            "updateTime": "2026-01-01 08:01:02.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 71
+        },
+        {
+            "nodeId": "target_039",
+            "nodeEncode": "4378369269556609767",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:39.000",
+            "updateTime": "2026-01-01 08:00:39.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 72
+        },
+        {
+            "nodeId": "target_005",
+            "nodeEncode": "-6034602793372547503",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:05.000",
+            "updateTime": "2026-01-01 08:00:05.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 73
+        },
+        {
+            "nodeId": "target_092",
+            "nodeEncode": "-2834876674585506721",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:32.000",
+            "updateTime": "2026-01-01 08:01:32.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 74
+        },
+        {
+            "nodeId": "target_089",
+            "nodeEncode": "-1519963857946963049",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:29.000",
+            "updateTime": "2026-01-01 08:01:29.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 75
+        },
+        {
+            "nodeId": "target_090",
+            "nodeEncode": "-7647290335678657036",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:30.000",
+            "updateTime": "2026-01-01 08:01:30.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 76
+        },
+        {
+            "nodeId": "target_013",
+            "nodeEncode": "7787234990053234881",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:13.000",
+            "updateTime": "2026-01-01 08:00:13.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 77
+        },
+        {
+            "nodeId": "target_083",
+            "nodeEncode": "2703911119221043966",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:23.000",
+            "updateTime": "2026-01-01 08:01:23.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 78
+        },
+        {
+            "nodeId": "target_054",
+            "nodeEncode": "4395459599206548536",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:54.000",
+            "updateTime": "2026-01-01 08:00:54.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 79
+        },
+        {
+            "nodeId": "target_012",
+            "nodeEncode": "7270721916387201117",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:12.000",
+            "updateTime": "2026-01-01 08:00:12.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 80
+        },
+        {
+            "nodeId": "target_003",
+            "nodeEncode": "4327360996517766254",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:03.000",
+            "updateTime": "2026-01-01 08:00:03.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 81
+        },
+        {
+            "nodeId": "target_079",
+            "nodeEncode": "9053214434666545924",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:19.000",
+            "updateTime": "2026-01-01 08:01:19.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 82
+        },
+        {
+            "nodeId": "target_069",
+            "nodeEncode": "-6300154917114143653",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:09.000",
+            "updateTime": "2026-01-01 08:01:09.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 83
+        },
+        {
+            "nodeId": "target_019",
+            "nodeEncode": "-3904237603257530269",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:19.000",
+            "updateTime": "2026-01-01 08:00:19.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 84
+        },
+        {
+            "nodeId": "target_007",
+            "nodeEncode": "-6727354250791067635",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:07.000",
+            "updateTime": "2026-01-01 08:00:07.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 85
+        },
+        {
+            "nodeId": "target_057",
+            "nodeEncode": "-5780453732573092169",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:57.000",
+            "updateTime": "2026-01-01 08:00:57.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 86
+        },
+        {
+            "nodeId": "target_016",
+            "nodeEncode": "7690866478798148131",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:16.000",
+            "updateTime": "2026-01-01 08:00:16.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 87
+        },
+        {
+            "nodeId": "target_021",
+            "nodeEncode": "7893511317970484817",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:21.000",
+            "updateTime": "2026-01-01 08:00:21.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 88
+        },
+        {
+            "nodeId": "target_085",
+            "nodeEncode": "7843055630256840252",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:25.000",
+            "updateTime": "2026-01-01 08:01:25.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 89
+        },
+        {
+            "nodeId": "target_051",
+            "nodeEncode": "-4943951487780349778",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:51.000",
+            "updateTime": "2026-01-01 08:00:51.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 90
+        },
+        {
+            "nodeId": "target_044",
+            "nodeEncode": "-4801564333475119830",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:44.000",
+            "updateTime": "2026-01-01 08:00:44.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 91
+        },
+        {
+            "nodeId": "target_067",
+            "nodeEncode": "8535780307476886890",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:07.000",
+            "updateTime": "2026-01-01 08:01:07.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 92
+        },
+        {
+            "nodeId": "target_053",
+            "nodeEncode": "-4293280928795780379",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:53.000",
+            "updateTime": "2026-01-01 08:00:53.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 93
+        },
+        {
+            "nodeId": "target_011",
+            "nodeEncode": "-50498864281819736",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:11.000",
+            "updateTime": "2026-01-01 08:00:11.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 94
+        },
+        {
+            "nodeId": "target_063",
+            "nodeEncode": "6677119594761818268",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:01:03.000",
+            "updateTime": "2026-01-01 08:01:03.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 95
+        },
+        {
+            "nodeId": "target_026",
+            "nodeEncode": "-6903966346244617113",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:26.000",
+            "updateTime": "2026-01-01 08:00:26.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 96
+        },
+        {
+            "nodeId": "target_052",
+            "nodeEncode": "-9123712229243576940",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:52.000",
+            "updateTime": "2026-01-01 08:00:52.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 97
+        },
+        {
+            "nodeId": "target_031",
+            "nodeEncode": "7835025973609036802",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:31.000",
+            "updateTime": "2026-01-01 08:00:31.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 98
+        },
+        {
+            "nodeId": "target_033",
+            "nodeEncode": "-6801120167648705221",
+            "nodeType": "user_id",
+            "createTime": "2026-01-01 08:00:33.000",
+            "updateTime": "2026-01-01 08:00:33.000",
+            "nodeEncodeId": 2,
+            "nodeTypeIndex": 99
+        }
+    ],
+    "edges": [
+        {
+            "source": "6453820489135108633",
+            "target": "-7078277925507158879",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-1533644870176128431",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "3008251887079352539",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "5865598732179520563",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-3689383156138497976",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "4349640195057353194",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-79341732293643875",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "6691538843066938209",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "9055325715869210074",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-9211274598613701312",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "1006465245340393917",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "3936898683083407061",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-5797820575950414587",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "2185676456621946576",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "1144809458789647390",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-61525802616121006",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-7074767679360955788",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "4127460795324927113",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-33862708500333159",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-163775836256864266",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-2260439382105244483",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "5854982268362201057",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-6567536011739107389",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "6656228064692639857",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "2186890493996800816",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-968362772566535834",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "8747181650480057222",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-1973532281873285574",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-1887527659850900853",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "722623713704155560",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-125350629018831408",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-6715555391716062467",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "2432614107867877672",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "6981380372710644077",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "4566571640735356637",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "434178334504176403",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-2799735956551931217",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "6831823939734259796",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-8364479867352743805",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-7155110291641302287",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-14954741610630350",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-4223439433907623368",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-1678856712143304614",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-4676916003100213534",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "2063711678619251364",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-5817306536890724458",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "1148946808388143736",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "1015890182922433774",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-3697664051943241034",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-2474155198762142730",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "7126379129765000481",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "6520694632836683833",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "9147143431849262791",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "8707239633302064246",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-7493258396138595425",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "1333352588077593593",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-3351495628198757227",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "7296552535048447226",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-2984628686701480154",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "9040346632069529038",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-4728448237257568007",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "7270043173215878343",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-1784929808056058081",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-108236709108115741",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "7060785818828278828",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-7503063557498254645",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "4283382827827853396",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-7111448008561415747",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "4812556354105345108",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-1160131955636012507",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "3803513913941369947",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "4378369269556609767",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-6034602793372547503",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-2834876674585506721",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-1519963857946963049",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-7647290335678657036",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "7787234990053234881",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "2703911119221043966",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "4395459599206548536",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "7270721916387201117",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "4327360996517766254",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "9053214434666545924",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-6300154917114143653",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-3904237603257530269",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-6727354250791067635",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-5780453732573092169",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "7690866478798148131",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "7893511317970484817",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "7843055630256840252",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-4943951487780349778",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-4801564333475119830",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "8535780307476886890",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-4293280928795780379",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-50498864281819736",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "6677119594761818268",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-6903966346244617113",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-9123712229243576940",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "7835025973609036802",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        },
+        {
+            "source": "6453820489135108633",
+            "target": "-6801120167648705221",
+            "edgeType": null,
+            "createTime": null,
+            "updateTime": null,
+            "isVirtual": true
+        }
+    ],
+    "region": "SHA",
+    "configId": "anti_fraud_1",
+    "firstStepCount": 99,
+    "secondStepCount": 0,
+    "tooManyNodes": false,
+    "totalNodeCount": 100
+}

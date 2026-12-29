@@ -1,0 +1,28 @@
+.customTable {
+  .ant-pro-card {
+    border-radius: 4px 4px 0px 0px;
+    margin-bottom: 0px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  }
+}
+
+.pro-form-list {
+  .ant-pro-form-list-container {
+    flex: auto !important;
+  }
+  .ant-form-item .ant-form-item-label {
+    display: block !important;
+  }
+}
+
+.mapping-edit-table {
+  .ant-table-tbody .ant-form-item.ant-form-item-vertical {
+    margin-block: 0 !important;
+    margin-bottom: 0 !important;
+  }
+
+  .ant-table-tbody .ant-form-item-control {
+    min-height: unset !important;
+    height: auto !important;
+  }
+}

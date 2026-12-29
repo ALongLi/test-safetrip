@@ -1,0 +1,35 @@
+.offline-followup-panel {
+  .offline-info-row {
+    display: flex;
+    align-items: flex-start;
+    padding: 6px 0;
+    font-size: 13px;
+    line-height: 22px;
+  }
+
+  .offline-info-label {
+    flex: 0 0 96px;
+    color: #86909c;
+  }
+
+  .offline-info-value {
+    flex: 1;
+    min-width: 0;
+    color: #1d2129;
+    word-break: break-word;
+  }
+
+  .offline-attachment-row {
+    display: flex;
+    align-items: center;
+    padding: 4px 0;
+  }
+
+  .offline-attachment-name {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}

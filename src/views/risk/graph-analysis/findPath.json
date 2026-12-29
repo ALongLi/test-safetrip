@@ -1,0 +1,200 @@
+{
+    "nodes": [
+        {
+            "nodeId": "155oxk33536",
+            "nodeEncode": "-4594749194904285726",
+            "nodeType": "contact_phone_c",
+            "createTime": "2026-03-19 12:50:09.000",
+            "updateTime": "2026-05-05 17:52:42.000",
+            "nodeEncodeId": null,
+            "nodeTypeIndex": 0
+        },
+        {
+            "nodeId": "2037465550579286016",
+            "nodeEncode": "5736677074207093516",
+            "nodeType": "device_chloro_fp",
+            "createTime": "2026-03-27 17:48:18.000",
+            "updateTime": "2026-04-04 16:15:11.000",
+            "nodeEncodeId": null,
+            "nodeTypeIndex": 0
+        },
+        {
+            "nodeId": "178sJW90435",
+            "nodeEncode": "5168296546423918206",
+            "nodeType": "contact_phone_c",
+            "createTime": "2026-04-04 16:15:11.000",
+            "updateTime": "2026-05-06 00:56:21.000",
+            "nodeEncodeId": null,
+            "nodeTypeIndex": 1
+        },
+        {
+            "nodeId": "2034586892213043200",
+            "nodeEncode": "-152782851111170282",
+            "nodeType": "device_chloro_fp",
+            "createTime": "2026-03-21 18:41:49.000",
+            "updateTime": "2026-04-09 11:19:22.000",
+            "nodeEncodeId": null,
+            "nodeTypeIndex": 1
+        },
+        {
+            "nodeId": "2037478920790294528",
+            "nodeEncode": "-8310719487831944898",
+            "nodeType": "device_chloro_fp",
+            "createTime": "2026-03-27 18:38:17.000",
+            "updateTime": "2026-04-09 11:35:25.000",
+            "nodeEncodeId": null,
+            "nodeTypeIndex": 2
+        },
+        {
+            "nodeId": "2036326769633349632",
+            "nodeEncode": "6882509748050930544",
+            "nodeType": "device_chloro_fp",
+            "createTime": "2026-04-01 16:30:19.000",
+            "updateTime": "2026-04-10 17:15:49.000",
+            "nodeEncodeId": null,
+            "nodeTypeIndex": 3
+        },
+        {
+            "nodeId": "2038199644920721408",
+            "nodeEncode": "-89331892395717247",
+            "nodeType": "device_chloro_fp",
+            "createTime": "2026-03-29 18:22:52.000",
+            "updateTime": "2026-04-05 15:43:09.000",
+            "nodeEncodeId": null,
+            "nodeTypeIndex": 4
+        },
+        {
+            "nodeId": "334JI5r54@qq.com#",
+            "nodeEncode": "2955754322483414159",
+            "nodeType": "contact_email",
+            "createTime": "2026-03-21 18:48:38.000",
+            "updateTime": "2026-05-06 00:56:21.000",
+            "nodeEncodeId": null,
+            "nodeTypeIndex": 0
+        },
+        {
+            "nodeId": "2037101491689598976",
+            "nodeEncode": "6379470196936611222",
+            "nodeType": "device_chloro_fp",
+            "createTime": "2026-03-26 17:37:46.000",
+            "updateTime": "2026-04-05 17:09:10.000",
+            "nodeEncodeId": null,
+            "nodeTypeIndex": 5
+        }
+    ],
+    "edges": [
+        {
+            "source": "-4594749194904285726",
+            "target": "5736677074207093516",
+            "edgeType": "支付13次",
+            "createTime": "2026-03-27 17:50:32.000",
+            "updateTime": "2026-04-02 14:29:07.000",
+            "isVirtual": false
+        },
+        {
+            "source": "5168296546423918206",
+            "target": "5736677074207093516",
+            "edgeType": "支付1次",
+            "createTime": "2026-04-04 16:15:11.000",
+            "updateTime": "2026-04-04 16:15:11.000",
+            "isVirtual": false
+        },
+        {
+            "source": "-4594749194904285726",
+            "target": "-152782851111170282",
+            "edgeType": "支付2次",
+            "createTime": "2026-03-21 18:48:38.000",
+            "updateTime": "2026-03-25 19:57:54.000",
+            "isVirtual": false
+        },
+        {
+            "source": "5168296546423918206",
+            "target": "-152782851111170282",
+            "edgeType": "支付2次",
+            "createTime": "2026-04-04 17:33:30.000",
+            "updateTime": "2026-04-09 11:19:22.000",
+            "isVirtual": false
+        },
+        {
+            "source": "-4594749194904285726",
+            "target": "-8310719487831944898",
+            "edgeType": "支付16次",
+            "createTime": "2026-03-27 18:45:25.000",
+            "updateTime": "2026-04-04 15:26:15.000",
+            "isVirtual": false
+        },
+        {
+            "source": "5168296546423918206",
+            "target": "-8310719487831944898",
+            "edgeType": "支付10次",
+            "createTime": "2026-04-04 16:44:58.000",
+            "updateTime": "2026-04-09 11:35:25.000",
+            "isVirtual": false
+        },
+        {
+            "source": "-4594749194904285726",
+            "target": "6882509748050930544",
+            "edgeType": "支付3次",
+            "createTime": "2026-04-01 16:32:32.000",
+            "updateTime": "2026-04-03 10:16:12.000",
+            "isVirtual": false
+        },
+        {
+            "source": "5168296546423918206",
+            "target": "6882509748050930544",
+            "edgeType": "支付1次",
+            "createTime": "2026-04-10 17:15:49.000",
+            "updateTime": "2026-04-10 17:15:49.000",
+            "isVirtual": false
+        },
+        {
+            "source": "-4594749194904285726",
+            "target": "-89331892395717247",
+            "edgeType": "支付4次",
+            "createTime": "2026-03-29 19:35:09.000",
+            "updateTime": "2026-03-29 22:51:10.000",
+            "isVirtual": false
+        },
+        {
+            "source": "5168296546423918206",
+            "target": "-89331892395717247",
+            "edgeType": "支付2次",
+            "createTime": "2026-04-05 15:42:49.000",
+            "updateTime": "2026-04-05 15:43:09.000",
+            "isVirtual": false
+        },
+        {
+            "source": "-4594749194904285726",
+            "target": "2955754322483414159",
+            "edgeType": "支付73次",
+            "createTime": "2026-03-21 18:48:38.000",
+            "updateTime": "2026-04-04 15:48:59.000",
+            "isVirtual": false
+        },
+        {
+            "source": "5168296546423918206",
+            "target": "2955754322483414159",
+            "edgeType": "支付200次",
+            "createTime": "2026-04-04 16:15:11.000",
+            "updateTime": "2026-05-06 00:56:21.000",
+            "isVirtual": false
+        },
+        {
+            "source": "-4594749194904285726",
+            "target": "6379470196936611222",
+            "edgeType": "支付8次",
+            "createTime": "2026-03-26 17:40:37.000",
+            "updateTime": "2026-04-03 15:06:33.000",
+            "isVirtual": false
+        },
+        {
+            "source": "5168296546423918206",
+            "target": "6379470196936611222",
+            "edgeType": "支付5次",
+            "createTime": "2026-04-05 12:00:44.000",
+            "updateTime": "2026-04-05 17:09:10.000",
+            "isVirtual": false
+        }
+    ],
+    "region": "SGP"
+}

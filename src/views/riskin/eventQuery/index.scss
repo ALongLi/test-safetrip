@@ -1,0 +1,48 @@
+.customTable {
+  .ant-pro-card {
+    border-radius: 4px 4px 0px 0px;
+    margin-bottom: 0px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  }
+}
+
+.pro-form-list {
+  .ant-pro-form-list-container {
+    flex: auto !important;
+  }
+
+  .ant-form-item .ant-form-item-label {
+    display: block !important;
+  }
+}
+
+// 自定义条件容器响应式布局
+.custom-conditions-container {
+  // 默认：最少2个，最多6个
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
+
+  // 小屏幕：2列
+  @media (min-width: 600px) and (max-width: 899px) {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  // 中等屏幕：3列
+  @media (min-width: 900px) and (max-width: 1199px) {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+
+  // 大屏幕：4列
+  @media (min-width: 1200px) and (max-width: 1499px) {
+    grid-template-columns: repeat(4, 1fr) !important;
+  }
+
+  // 超大屏幕：5列
+  @media (min-width: 1500px) and (max-width: 1799px) {
+    grid-template-columns: repeat(5, 1fr) !important;
+  }
+
+  // 超超大屏幕：6列
+  @media (min-width: 1800px) {
+    grid-template-columns: repeat(6, 1fr) !important;
+  }
+}

@@ -1,0 +1,75 @@
+.intelligence-container {
+  .ant-pro-list-row-title {
+    width: 100% !important;
+    cursor: default; //原本默认样式是pointer，不需要
+  }
+
+  .ant-pro-list-row-title:hover {
+    color: rgba(0, 0, 0, 0.88); //原本默认样式是悬浮变蓝，不需要
+  }
+
+  .ant-pro-list-row-header-option {
+    position: absolute;
+    // margin-top: 38px;
+  }
+
+  .ant-pro-card-body {
+    padding-inline: 0px !important;
+  }
+
+  .ant-pro-list-row-content {
+    margin-inline-end: 0px !important;
+  }
+
+  .ant-pro-table-list-toolbar-right {
+    justify-content: start !important;
+  }
+
+  .source_container {
+    .ant-space {
+      width: 100% !important;
+      column-gap: 0px !important;
+      .ant-space-item {
+        width: 50% !important;
+      }
+    }
+
+  }
+
+  .title-container {
+
+    word-wrap: normal;
+    overflow-wrap: normal;
+    width: calc(90vw - 750px);
+    text-overflow: ellipsis;
+    overflow: hidden;
+
+  }
+
+
+}
+
+.distribute_container {
+  .ant-form-item {
+    margin-bottom: 8px !important;
+  }
+}
+
+.dynamic-delete-button {
+  position: relative;
+  top: 4px;
+  margin: 0 8px;
+  color: #999;
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.dynamic-delete-button:hover {
+  color: #777;
+}
+
+.dynamic-delete-button[disabled] {
+  cursor: not-allowed;
+  opacity: 0.5;
+}

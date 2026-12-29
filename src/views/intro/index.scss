@@ -1,0 +1,128 @@
+.intro-container {
+  height: calc(100% - 40px);
+  display: flex;
+  flex-direction: column;
+  .intro-title{
+    font-size: 20px;
+    margin:20px 0px;
+  }
+
+  .top-intro-container {
+    background-color: rgb(86,96,120);
+    border-radius: 8px;
+    padding: 30px 45px;
+    .title {
+      color: #fff;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    .intro-text {
+      margin: 10px 0px;
+      color: #fff;
+      width: 80%;
+    }
+
+    .btn-container {
+      display: flex;
+      margin: 30px 0px 15px 0px;
+
+      Button {
+        width: 140px;
+      }
+    }
+  }
+
+  .bottom-intro-container {
+    flex-grow: 1;
+    background-color: #fff;
+    padding: 35px 65px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+
+    .product-title {
+      font-size: 18px;
+      height: 20px;
+      line-height: 20px;
+      display: flex;
+
+      .title-before {
+        width: 4px;
+        height: 100%;
+        background-color: rgb(22, 119, 255);
+      }
+
+      .title-text {
+        font-weight: bold;
+        margin-left: 6px;
+      }
+    }
+
+    .product-content {
+      margin-top: 8px;
+      width: 80%;
+    }
+
+    .question-feedback-title {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    .product-example-container{
+      display: flex;
+      width: 80%;
+      margin-bottom: 15px;
+      .product-example-img{
+        width: 70%;
+        margin-top: 12px;
+      }
+      .product-example-text{
+        display: flex;
+        align-items: center;
+        .title{
+          font-weight: bold;
+          color:#1677ff;
+          margin-left: 40px;
+        }
+        li{
+          margin-top: 8px;
+        }
+      }
+    }
+
+    .question-feedback-content {
+      margin-top: 8px;
+      span{
+        width: 25px;
+        display: inline-block;
+      }
+    }
+    .product-example-img{
+      display: block;
+      // margin:0 auto;
+      margin-left: 15px;
+      width:50%;
+      margin-top: 8px;
+      // box-shadow: 0px 4px 10px 0px rgba(125, 124, 124, 0.2);
+    }
+
+    .document-container {
+      margin-top: 35px;
+
+      .document-link {
+        margin-top: 15px;
+        width: 250px;
+        height: 120px;
+        border: 1px solid rgba(128, 128, 128, 0.138);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        // color: rgba(128, 128, 128, 0.512)
+        .document-text{
+          margin-left: 6px;
+          color: rgba(0, 0, 0, 0.88);
+        }
+      }
+    }
+  }
+}

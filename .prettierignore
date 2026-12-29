@@ -1,0 +1,6 @@
+.prettierignore
+**/*.svg
+package.json
+/dist
+.editorconfig
+.next/

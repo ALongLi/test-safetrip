@@ -1,0 +1,56 @@
+// 搬运自 cloudweb src/components/NewAndOr/index.scss（40 行）。选择器与声明逐条原样保留，
+// 两处改动：
+//   1. 整体收进 .nse-andor 作用域根（见 design「样式迁移」）——andor_root / expressItem /
+//      triangle / tools / fullscreen 都是通名，落到全局会污染整站。
+//   2. .fullscreen 与 .nse-andor 在同一个元素上（index.jsx 的最外层 div className 为
+//      'nse-andor fullscreen'），所以写成 &.fullscreen 同元素选择器而不是后代选择器。
+//
+// 同时在这里接入 _compat.scss（任务 4.5 的原子类补偿层）。它是 SCSS partial，没有任何
+// 文件引用就不会被编译进产物；由本文件统一引入，三个搬运组件只要有一个被打包，补偿层就生效。
+// _compat.scss 内部自带 .nse-andor / .test_script_container / .ant-modal-confirm 三个作用域
+// 根，故在此处于顶层 @use，不能嵌到下面的 .nse-andor 里（会多套一层）。
+@use './compat';
+
+.nse-andor {
+  .andor_root {
+    padding: 0px 20px 20px 20px;
+  }
+  .expressItem {
+    border: 1px solid #fceac7;
+    padding: 5px 5px 0px 5px;
+    margin-bottom: 10px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .triangle {
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid #1890ff;
+    margin-left: 40%;
+    margin-top: 2px;
+  }
+  // 与 .nse-andor 同元素，不是后代
+  &.fullscreen {
+    position: fixed;
+    background: white;
+    z-index: 100;
+    width: 100%;
+    top: 0px;
+    left: 0px;
+    height: 100%;
+    padding: 20px;
+    overflow: auto;
+  }
+  .tools {
+    border: 1px solid #ded8f8;
+    width: 50px;
+    padding-left: 3px;
+    padding-right: 3px;
+    text-align: center;
+    height: 24px;
+  }
+}

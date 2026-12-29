@@ -1,0 +1,55 @@
+.customTable{
+    .ant-pro-card{
+        border-radius: 4px 4px 0px 0px;
+        margin-bottom: 0px;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    }
+}
+
+// 行级智能化标记（三行：全流程 / 方案 / 用例），配色与标记面板一致
+.automation-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.automation-cell-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.automation-cell-dot {
+  flex: 0 0 auto;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+}
+.automation-cell-dot-yes {
+  background: #165dff;
+}
+.automation-cell-dot-no {
+  background: #c9cdd4;
+}
+.automation-cell-dot-other {
+  background: #ff9a2e;
+}
+
+.automation-cell-name {
+  color: #4e5969;
+}
+
+.automation-cell-val {
+  margin-left: auto;
+}
+.automation-cell-val-yes {
+  color: #165dff;
+}
+.automation-cell-val-no {
+  color: #86909c;
+}
+.automation-cell-val-other {
+  color: #ff9a2e;
+}

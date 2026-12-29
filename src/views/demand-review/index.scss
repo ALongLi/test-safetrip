@@ -1,0 +1,95 @@
+.demand-review-page {
+  padding: 24px;
+
+  .demand-review-header {
+    margin-bottom: 16px;
+
+    .header-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      .title-text {
+        font-size: 18px;
+        font-weight: 600;
+        color: rgba(0, 0, 0, 0.85);
+      }
+
+      .title-actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+    }
+
+    .header-subtitle {
+      margin-top: 4px;
+      font-size: 13px;
+      color: #666;
+    }
+  }
+
+  .demand-review-stepper {
+    margin-bottom: 24px;
+    padding: 16px 24px;
+    background: #fff;
+    border-radius: 8px;
+  }
+
+  .demand-review-body {
+    display: flex;
+    // 两栏各自独立成列：任一栏的内在高度都不应把另一栏拉伸（stretch 是 flex 默认值）
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .demand-review-main {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .demand-review-sidebar {
+    width: 280px;
+    flex-shrink: 0;
+    transition: width 0.2s ease, opacity 0.2s ease;
+  }
+
+  // 收起态必须彻底退出布局：只归零宽度时盒子仍是 auto 高度，内容在 0 宽下逐字换行，
+  // 会把 .demand-review-body（flex + align-items: stretch）的行高撑到数万 px，
+  // 连带把 .demand-review-main 拉伸出一大片空白
+  .demand-review-sidebar-collapsed {
+    display: none;
+  }
+
+  .action-card {
+    .action-buttons {
+      display: flex;
+      gap: 12px 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .manual-terminate-button {
+      color: #d46b08;
+      border-color: #faad14;
+      background: #fffbe6;
+
+      &:hover,
+      &:focus {
+        color: #ad4e00;
+        border-color: #d48806;
+        background: #fff7e6;
+      }
+    }
+
+    .action-role-info {
+      font-size: 13px;
+      color: #666;
+      line-height: 1.6;
+    }
+  }
+  .jcsb{
+
+    justify-content: space-between;
+  }
+}

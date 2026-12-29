@@ -1,0 +1,7 @@
+.content-container {
+  word-wrap: normal;
+  overflow-wrap: normal;
+  width: calc(90vw - 750px);
+  text-overflow: ellipsis;
+  overflow: hidden;
+}

@@ -1,0 +1,29 @@
+.demand-create-v2 {
+  padding: 24px;
+
+  .form-section {
+    margin-bottom: 24px;
+  }
+
+  .dynamic-fields-section {
+    margin-top: 16px;
+  }
+
+  .action-bar {
+    margin-top: 24px;
+    text-align: right;
+  }
+
+  // 文档解析字段：按 Agent 分组的内层卡片，自上而下依次排列
+  .agent-group-card {
+    margin-bottom: 16px;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .agent-group-empty {
+    color: #999;
+  }
+}

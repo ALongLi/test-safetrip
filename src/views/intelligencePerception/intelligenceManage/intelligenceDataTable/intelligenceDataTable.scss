@@ -1,0 +1,14 @@
+.intelligence-table-container {
+
+  .ant-pro-table-list-toolbar-left{
+    flex: none;
+    width: 0px !important;
+  }
+  .ant-pro-table-list-toolbar-right{
+    flex: 1;
+    display: block;
+  }
+  .ant-table-column-title{
+    word-break: break-all !important;
+  }
+}

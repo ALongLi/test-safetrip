@@ -1,0 +1,13 @@
+.source_container {
+  .ant-col{
+    max-width: 100% !important;
+  }
+  .ant-space {
+    width: 100% !important;
+    column-gap: 0px !important;
+    .ant-space-item {
+      width: 50% !important;
+    }
+  }
+
+}

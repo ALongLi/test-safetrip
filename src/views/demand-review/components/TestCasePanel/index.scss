@@ -1,0 +1,124 @@
+.test-case-panel {
+  .group-pass-count {
+    color: #52c41a;
+    font-weight: 500;
+    margin-left: 8px;
+  }
+
+  .case-card {
+    // antd Card 默认边框是 #f0f0f0，同一页签下多条用例挨在一起时几乎看不出分界，
+    // 这里加深到 #d0d5dd 并给标题栏一点底色，让每条用例的边界清楚
+    border-color: #d0d5dd;
+
+    > .ant-card-head {
+      background: #fafbfc;
+      border-bottom-color: #e5e6eb;
+    }
+
+    .ant-checkbox-inner{
+      border-radius: 50%;
+    }
+  }
+  .case-card.case-card-passed {
+    // 已通过的用例沿用绿色描边，同样加深一档，与上面的默认态保持同等对比度
+    border-color: #95de64;
+    background: color-mix(in oklab,lab(97.8462% -6.94966 1.85487) 40%,transparent);
+
+    > .ant-card-head {
+      background: #f6ffed;
+      border-bottom-color: #b7eb8f;
+    }
+  }
+
+  .case-status-icon {
+    font-size: 18px;
+  }
+
+  .case-status-empty {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #d9d9d9;
+    border-radius: 50%;
+  }
+
+  .case-stat-row {
+    margin-top: 12px;
+  }
+
+  .case-stat-box {
+    background: #fafafa;
+    border-radius: 6px;
+    padding: 8px 12px;
+  }
+
+  .case-stat-label {
+    font-size: 12px;
+    color: #86909c;
+    margin-bottom: 4px;
+  }
+
+  .case-stat-value {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1d2129;
+  }
+
+  .case-stat-rate-detail {
+    font-size: 12px;
+    color: #86909c;
+    font-weight: 400;
+    margin-left: 6px;
+  }
+
+  .case-scope-hint {
+    color: #86909c;
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  // 子契约页签：名称与「通过数/总数」徽标按整体状态着色
+  .case-group-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .case-group-tab-badge {
+    font-size: 12px;
+    line-height: 18px;
+    padding: 0 6px;
+    border-radius: 9px;
+    background: #f2f3f5;
+    color: #86909c;
+  }
+  .case-group-tab-pass {
+    .case-group-tab-name { color: #00b42a; }
+    .case-group-tab-badge { background: #00b42a; color: #fff; }
+  }
+  .case-group-tab-fail {
+    .case-group-tab-name { color: #f53f3f; }
+    .case-group-tab-badge { background: #f53f3f; color: #fff; }
+  }
+  .case-group-tab-empty .case-group-tab-name { color: #86909c; }
+
+  // 选中态底部分隔线跟随当前子契约的状态色
+  .case-group-tabs-pass .ant-tabs-ink-bar { background: #00b42a; }
+  .case-group-tabs-fail .ant-tabs-ink-bar { background: #f53f3f; }
+  .case-group-tabs-empty .ant-tabs-ink-bar { background: #c9cdd4; }
+
+  .case-group-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 12px;
+    margin-bottom: 12px;
+    background: #f7f8fa;
+    border-radius: 6px;
+  }
+  .case-group-scope-label {
+    color: #86909c;
+    font-size: 12px;
+  }
+}
